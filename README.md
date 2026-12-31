@@ -202,3 +202,34 @@ The analysis of VESTRIX customer and payment data revealed the following finding
 - KYC analysis highlights a gap in verification completion.
 - Investment participation analysis helps identify customer engagement opportunities.
 - Payment failure analysis helps identify operational improvement areas.
+
+## 🚀 How to Run the Project
+
+### 1. Clone the Repository
+```bash
+git clone https://github.com/kumarishreya-ai-ds/VESTRIX-Business-Intelligence-Project.git
+```
+
+### 2. Open the Project
+```bash
+cd VESTRIX-Business-Intelligence-Project
+```
+
+### 3. Install Required Python Libraries
+```bash
+pip install pandas matplotlib seaborn openpyxl
+```
+
+### 4. Run Python Analysis
+```bash
+python src/analysis/customer_analysis.py
+python src/analysis/payment_analysis.py
+python src/analysis/customer_funnel_analysis.py
+python src/analysis/sql_business_analysis.py
+```
+
+### 5. Explore the Dashboard
+Open the VESTRIX Power BI `.pbix` file using Microsoft Power BI Desktop.
+
+### 6. View Reports
+Explore the Excel business report and PDF dashboard available in the project folders.
