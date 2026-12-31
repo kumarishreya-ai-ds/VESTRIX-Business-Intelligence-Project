@@ -1,0 +1,1001 @@
+customer_id,age,city,registration_date,kyc_status,investment_status,payment_status,investment_amount
+1001,56,Patna,2025-03-13,Completed,Invested,Success,31328
+1002,46,Bangalore,2025-06-01,Completed,Invested,Success,29013
+1003,32,Bangalore,2025-07-27,Completed,Not Invested,Success,25002
+1004,25,Patna,2025-02-18,Completed,Not Invested,Success,30563
+1005,38,Mumbai,2025-06-03,Completed,Not Invested,Success,22986
+1006,56,Pune,2025-10-20,Completed,Not Invested,Failed,46777
+1007,36,Pune,2025-03-09,Completed,Invested,Success,38758
+1008,40,Pune,2025-02-19,Completed,Not Invested,Success,32192
+1009,28,Bangalore,2025-06-01,Pending,Not Invested,Success,38884
+1010,28,Bangalore,2025-01-19,Completed,Invested,Success,16458
+1011,41,Mumbai,2025-04-10,Completed,Not Invested,Success,35516
+1012,53,Pune,2025-03-01,Completed,Invested,Success,17732
+1013,57,Pune,2025-06-16,Rejected,Invested,Success,11248
+1014,41,Patna,2025-07-21,Completed,Not Invested,Success,11014
+1015,20,Bangalore,2025-05-26,Completed,Invested,Success,23238
+1016,39,Pune,2025-06-13,Completed,Invested,Success,9195
+1017,19,Mumbai,2025-08-30,Completed,Invested,Success,8570
+1018,41,Mumbai,2025-03-10,Completed,Invested,Success,28265
+1019,47,Pune,2025-06-24,Completed,Invested,Success,42162
+1020,55,Bangalore,2025-02-18,Rejected,Invested,Success,31261
+1021,19,Mumbai,2025-04-18,Completed,Not Invested,Success,17198
+1022,38,Patna,2025-08-14,Pending,Invested,Pending,15623
+1023,50,Mumbai,2025-06-10,Pending,Invested,Success,35644
+1024,29,Delhi,2025-04-29,Completed,Invested,Success,26116
+1025,39,Delhi,2025-05-29,Rejected,Not Invested,Success,37646
+1026,42,Bangalore,2025-05-30,Completed,Invested,Success,11682
+1027,44,Pune,2025-10-20,Completed,Not Invested,Success,25333
+1028,59,Bangalore,2025-05-23,Completed,Not Invested,Success,33842
+1029,45,Bangalore,2025-06-09,Completed,Not Invested,Success,31831
+1030,33,Bangalore,2025-01-11,Completed,Invested,Success,46598
+1031,32,Bangalore,2025-05-18,Completed,Not Invested,Success,26628
+1032,20,Patna,2025-03-19,Completed,Invested,Success,32056
+1033,54,Patna,2025-03-18,Completed,Not Invested,Success,22469
+1034,24,Mumbai,2025-09-11,Completed,Not Invested,Success,22376
+1035,38,Delhi,2025-09-15,Completed,Invested,Success,9449
+1036,26,Bangalore,2025-11-16,Completed,Invested,Success,25018
+1037,56,Mumbai,2025-10-18,Completed,Invested,Success,6170
+1038,35,Delhi,2025-09-20,Pending,Not Invested,Success,24599
+1039,21,Pune,2025-03-26,Completed,Invested,Success,39835
+1040,42,Patna,2025-05-26,Pending,Invested,Success,13216
+1041,31,Delhi,2025-11-19,Completed,Invested,Success,39385
+1042,26,Pune,2025-02-11,Completed,Not Invested,Success,8337
+1043,43,Delhi,2025-05-05,Completed,Not Invested,Success,49855
+1044,19,Patna,2025-06-16,Completed,Not Invested,Success,47799
+1045,37,Patna,2025-08-29,Completed,Not Invested,Success,19659
+1046,45,Mumbai,2025-10-07,Pending,Invested,Success,41766
+1047,24,Bangalore,2025-07-07,Completed,Invested,Success,37377
+1048,25,Delhi,2025-10-29,Pending,Not Invested,Success,22060
+1049,52,Delhi,2025-01-19,Pending,Invested,Success,17606
+1050,31,Pune,2025-03-09,Pending,Invested,Success,46789
+1051,34,Patna,2025-08-06,Rejected,Invested,Success,9220
+1052,53,Delhi,2025-04-12,Completed,Invested,Success,38161
+1053,57,Patna,2025-02-11,Completed,Invested,Failed,49995
+1054,21,Delhi,2025-10-15,Completed,Not Invested,Success,28862
+1055,19,Mumbai,2025-06-16,Completed,Invested,Pending,28758
+1056,23,Bangalore,2025-04-19,Completed,Invested,Success,22282
+1057,59,Delhi,2025-02-05,Pending,Invested,Success,41668
+1058,21,Patna,2025-08-20,Completed,Not Invested,Success,21620
+1059,46,Mumbai,2025-08-17,Completed,Invested,Success,20290
+1060,35,Delhi,2025-06-13,Completed,Not Invested,Success,28412
+1061,43,Pune,2025-03-14,Completed,Not Invested,Success,47874
+1062,51,Bangalore,2025-05-16,Completed,Invested,Success,43407
+1063,27,Delhi,2025-03-11,Pending,Not Invested,Failed,35312
+1064,53,Mumbai,2025-07-15,Completed,Not Invested,Success,36660
+1065,31,Pune,2025-09-26,Completed,Not Invested,Success,19656
+1066,48,Mumbai,2025-02-18,Completed,Not Invested,Success,11172
+1067,32,Mumbai,2025-11-12,Completed,Invested,Success,14944
+1068,25,Pune,2025-05-10,Completed,Invested,Success,7284
+1069,31,Mumbai,2025-01-05,Completed,Invested,Success,18429
+1070,40,Pune,2025-01-27,Completed,Invested,Success,1570
+1071,57,Delhi,2025-06-09,Completed,Not Invested,Success,23406
+1072,38,Pune,2025-05-29,Completed,Invested,Success,35118
+1073,33,Pune,2025-09-21,Completed,Not Invested,Pending,45658
+1074,35,Bangalore,2025-08-18,Completed,Not Invested,Success,3439
+1075,41,Pune,2025-07-19,Completed,Not Invested,Failed,30341
+1076,43,Pune,2025-02-19,Completed,Not Invested,Success,43363
+1077,42,Delhi,2025-03-08,Rejected,Invested,Success,16801
+1078,58,Bangalore,2025-10-27,Completed,Invested,Success,7694
+1079,46,Patna,2025-02-27,Completed,Invested,Success,6351
+1080,32,Delhi,2025-09-16,Completed,Invested,Success,16878
+1081,18,Delhi,2025-11-22,Completed,Invested,Success,1178
+1082,42,Patna,2025-05-10,Completed,Invested,Success,31140
+1083,24,Pune,2025-08-03,Completed,Not Invested,Success,34256
+1084,26,Mumbai,2025-06-21,Rejected,Invested,Success,30277
+1085,41,Bangalore,2025-09-15,Completed,Invested,Success,26683
+1086,18,Mumbai,2025-04-12,Completed,Not Invested,Success,27945
+1087,25,Patna,2025-07-28,Completed,Invested,Success,2002
+1088,41,Delhi,2025-10-18,Completed,Invested,Success,22165
+1089,28,Delhi,2025-10-13,Completed,Not Invested,Success,16698
+1090,34,Bangalore,2025-04-26,Completed,Not Invested,Pending,21911
+1091,25,Delhi,2025-09-21,Pending,Not Invested,Success,16367
+1092,52,Delhi,2025-05-30,Completed,Invested,Success,14766
+1093,52,Bangalore,2025-10-27,Completed,Not Invested,Success,39922
+1094,50,Bangalore,2025-02-05,Rejected,Not Invested,Success,35708
+1095,22,Patna,2025-11-29,Completed,Invested,Success,43502
+1096,59,Delhi,2025-10-14,Rejected,Not Invested,Success,31713
+1097,56,Delhi,2025-10-30,Completed,Not Invested,Success,7867
+1098,58,Patna,2025-11-07,Pending,Invested,Success,13990
+1099,45,Pune,2025-07-27,Completed,Invested,Success,35862
+1100,24,Pune,2025-04-16,Pending,Not Invested,Success,38785
+1101,26,Pune,2025-06-07,Rejected,Not Invested,Success,9719
+1102,25,Patna,2025-05-01,Completed,Invested,Failed,6810
+1103,29,Delhi,2025-02-24,Rejected,Not Invested,Success,36807
+1104,51,Patna,2025-01-12,Completed,Invested,Success,30131
+1105,50,Patna,2025-05-25,Completed,Invested,Success,15244
+1106,40,Pune,2025-05-16,Completed,Invested,Success,20367
+1107,41,Mumbai,2025-01-03,Completed,Not Invested,Pending,19125
+1108,54,Delhi,2025-05-24,Completed,Not Invested,Success,6878
+1109,52,Pune,2025-01-30,Completed,Invested,Failed,19649
+1110,57,Mumbai,2025-08-25,Completed,Invested,Success,42633
+1111,39,Mumbai,2025-10-06,Pending,Invested,Success,11922
+1112,44,Bangalore,2025-04-25,Pending,Not Invested,Success,28426
+1113,52,Delhi,2025-04-14,Completed,Not Invested,Success,38179
+1114,18,Mumbai,2025-04-28,Completed,Not Invested,Pending,33671
+1115,52,Pune,2025-01-05,Completed,Not Invested,Success,13680
+1116,54,Bangalore,2025-09-05,Completed,Not Invested,Success,27801
+1117,31,Delhi,2025-11-17,Completed,Invested,Success,37431
+1118,20,Patna,2025-05-01,Completed,Invested,Success,24514
+1119,18,Pune,2025-10-13,Completed,Invested,Success,49739
+1120,22,Mumbai,2025-05-29,Rejected,Not Invested,Success,31436
+1121,43,Mumbai,2025-03-25,Completed,Not Invested,Success,14836
+1122,31,Pune,2025-08-19,Completed,Invested,Success,22700
+1123,56,Mumbai,2025-10-15,Completed,Not Invested,Failed,5970
+1124,44,Bangalore,2025-06-10,Completed,Invested,Success,31359
+1125,26,Delhi,2025-09-29,Completed,Invested,Success,15453
+1126,32,Bangalore,2025-02-07,Completed,Not Invested,Success,39544
+1127,32,Mumbai,2025-08-14,Completed,Not Invested,Success,39007
+1128,43,Patna,2025-05-22,Completed,Not Invested,Success,27933
+1129,59,Delhi,2025-10-19,Rejected,Invested,Success,26457
+1130,30,Delhi,2025-05-31,Pending,Invested,Success,7023
+1131,49,Pune,2025-04-24,Completed,Not Invested,Pending,21887
+1132,56,Pune,2025-08-25,Completed,Invested,Success,48261
+1133,49,Patna,2025-03-07,Completed,Invested,Success,31669
+1134,21,Delhi,2025-09-15,Completed,Not Invested,Success,46141
+1135,47,Patna,2025-09-06,Completed,Invested,Success,23490
+1136,54,Pune,2025-11-27,Completed,Not Invested,Success,30161
+1137,40,Pune,2025-11-19,Completed,Not Invested,Failed,13919
+1138,56,Delhi,2025-06-29,Completed,Invested,Failed,14957
+1139,32,Bangalore,2025-07-09,Completed,Invested,Failed,2564
+1140,46,Mumbai,2025-06-03,Rejected,Not Invested,Pending,38583
+1141,53,Pune,2025-07-15,Rejected,Not Invested,Success,11066
+1142,30,Pune,2025-11-07,Pending,Not Invested,Success,33585
+1143,49,Bangalore,2025-09-19,Completed,Not Invested,Success,32028
+1144,24,Bangalore,2025-05-23,Pending,Not Invested,Success,6630
+1145,39,Patna,2025-11-12,Completed,Not Invested,Success,40687
+1146,45,Patna,2025-04-11,Pending,Invested,Success,2542
+1147,19,Mumbai,2025-09-01,Completed,Invested,Success,5098
+1148,59,Mumbai,2025-01-12,Pending,Invested,Success,43482
+1149,23,Delhi,2025-08-27,Completed,Invested,Success,33386
+1150,45,Patna,2025-02-18,Pending,Invested,Success,33977
+1151,45,Pune,2025-02-11,Rejected,Invested,Success,49125
+1152,37,Patna,2025-06-15,Completed,Not Invested,Success,29216
+1153,47,Pune,2025-03-23,Completed,Invested,Success,13101
+1154,28,Bangalore,2025-10-18,Rejected,Invested,Success,36518
+1155,45,Patna,2025-06-07,Completed,Invested,Success,8561
+1156,42,Bangalore,2025-08-04,Pending,Invested,Success,9109
+1157,56,Mumbai,2025-06-07,Completed,Invested,Success,35871
+1158,50,Mumbai,2025-05-14,Completed,Invested,Success,45314
+1159,18,Delhi,2025-03-08,Completed,Invested,Success,17985
+1160,44,Patna,2025-01-07,Completed,Not Invested,Success,21305
+1161,30,Bangalore,2025-01-14,Pending,Not Invested,Success,8357
+1162,58,Pune,2025-03-14,Completed,Not Invested,Success,12120
+1163,20,Mumbai,2025-06-12,Completed,Not Invested,Success,8677
+1164,56,Mumbai,2025-03-07,Completed,Invested,Success,30611
+1165,23,Pune,2025-05-10,Completed,Not Invested,Success,23542
+1166,25,Bangalore,2025-07-25,Pending,Not Invested,Success,19145
+1167,44,Bangalore,2025-10-03,Rejected,Invested,Success,24905
+1168,26,Patna,2025-09-13,Completed,Not Invested,Success,12326
+1169,54,Patna,2025-09-23,Pending,Invested,Success,14390
+1170,50,Delhi,2025-01-25,Pending,Not Invested,Success,17392
+1171,59,Mumbai,2025-10-08,Completed,Not Invested,Success,47098
+1172,41,Patna,2025-09-10,Rejected,Invested,Success,9984
+1173,32,Bangalore,2025-11-06,Completed,Not Invested,Success,5995
+1174,49,Pune,2025-10-16,Completed,Not Invested,Success,28981
+1175,49,Bangalore,2025-06-13,Pending,Not Invested,Success,11767
+1176,41,Mumbai,2025-04-05,Completed,Invested,Success,40666
+1177,58,Bangalore,2025-09-27,Pending,Not Invested,Success,7243
+1178,29,Delhi,2025-11-17,Pending,Invested,Failed,38439
+1179,56,Mumbai,2025-04-20,Completed,Invested,Success,49273
+1180,19,Pune,2025-11-06,Pending,Invested,Success,49976
+1181,20,Delhi,2025-08-26,Completed,Not Invested,Success,27069
+1182,54,Mumbai,2025-01-25,Completed,Not Invested,Success,29052
+1183,34,Pune,2025-05-21,Completed,Not Invested,Success,46272
+1184,19,Delhi,2025-04-27,Rejected,Not Invested,Success,44230
+1185,19,Delhi,2025-01-25,Completed,Invested,Success,29448
+1186,45,Mumbai,2025-03-20,Completed,Invested,Failed,11275
+1187,40,Patna,2025-03-09,Completed,Invested,Success,4057
+1188,54,Delhi,2025-06-22,Pending,Invested,Success,4087
+1189,49,Delhi,2025-01-12,Completed,Invested,Failed,17035
+1190,50,Pune,2025-10-15,Completed,Invested,Success,1454
+1191,18,Bangalore,2025-05-08,Completed,Invested,Failed,47062
+1192,36,Mumbai,2025-04-06,Completed,Invested,Success,24044
+1193,19,Mumbai,2025-04-02,Pending,Invested,Success,33955
+1194,43,Patna,2025-05-21,Completed,Invested,Success,41769
+1195,49,Patna,2025-01-31,Completed,Not Invested,Success,15638
+1196,23,Mumbai,2025-11-30,Rejected,Not Invested,Failed,42962
+1197,49,Patna,2025-01-20,Completed,Not Invested,Success,3627
+1198,21,Pune,2025-05-26,Rejected,Invested,Success,23647
+1199,28,Mumbai,2025-11-12,Completed,Invested,Success,46028
+1200,34,Patna,2025-06-09,Pending,Not Invested,Success,12059
+1201,55,Mumbai,2025-02-12,Completed,Invested,Success,48064
+1202,41,Bangalore,2025-09-11,Completed,Invested,Success,3895
+1203,22,Delhi,2025-05-10,Pending,Invested,Success,25889
+1204,51,Mumbai,2025-03-01,Pending,Invested,Success,1345
+1205,23,Delhi,2025-05-31,Pending,Invested,Success,34432
+1206,39,Patna,2025-10-14,Completed,Invested,Success,46222
+1207,28,Delhi,2025-01-05,Pending,Not Invested,Success,39172
+1208,33,Mumbai,2025-09-23,Pending,Invested,Success,14231
+1209,50,Bangalore,2025-05-10,Completed,Invested,Success,33622
+1210,26,Patna,2025-09-24,Pending,Not Invested,Success,36085
+1211,23,Mumbai,2025-06-27,Pending,Invested,Success,4332
+1212,33,Patna,2025-09-10,Completed,Invested,Success,32832
+1213,46,Pune,2025-02-25,Completed,Not Invested,Success,12967
+1214,20,Delhi,2025-03-24,Completed,Invested,Success,41525
+1215,37,Pune,2025-04-09,Completed,Invested,Success,13607
+1216,53,Mumbai,2025-05-29,Completed,Invested,Success,12958
+1217,36,Bangalore,2025-11-25,Completed,Invested,Success,29166
+1218,43,Patna,2025-06-05,Completed,Invested,Success,43981
+1219,20,Delhi,2025-07-09,Completed,Not Invested,Failed,3081
+1220,36,Patna,2025-09-20,Completed,Invested,Success,10082
+1221,37,Mumbai,2025-03-21,Pending,Invested,Success,8918
+1222,49,Patna,2025-09-09,Rejected,Invested,Failed,28591
+1223,24,Delhi,2025-04-07,Completed,Invested,Success,29613
+1224,58,Mumbai,2025-09-17,Rejected,Not Invested,Success,19327
+1225,50,Patna,2025-09-17,Completed,Invested,Success,14919
+1226,57,Bangalore,2025-04-13,Completed,Invested,Success,12314
+1227,56,Mumbai,2025-02-09,Completed,Invested,Failed,34304
+1228,35,Mumbai,2025-09-30,Completed,Invested,Pending,10524
+1229,57,Bangalore,2025-04-11,Pending,Invested,Success,44200
+1230,18,Pune,2025-11-04,Pending,Not Invested,Success,7935
+1231,28,Delhi,2025-08-09,Completed,Invested,Failed,2048
+1232,45,Pune,2025-11-04,Completed,Invested,Success,5565
+1233,42,Patna,2025-05-04,Completed,Invested,Success,23380
+1234,40,Bangalore,2025-08-19,Completed,Not Invested,Failed,3907
+1235,48,Pune,2025-06-27,Completed,Invested,Success,33907
+1236,47,Mumbai,2025-03-04,Completed,Not Invested,Success,33440
+1237,59,Patna,2025-04-26,Pending,Not Invested,Success,6166
+1238,52,Patna,2025-07-10,Rejected,Not Invested,Failed,37622
+1239,24,Pune,2025-03-03,Completed,Invested,Success,25592
+1240,33,Pune,2025-09-13,Rejected,Invested,Success,10609
+1241,43,Bangalore,2025-01-07,Completed,Not Invested,Success,36154
+1242,19,Delhi,2025-06-04,Completed,Not Invested,Success,35432
+1243,18,Pune,2025-04-02,Completed,Not Invested,Success,27005
+1244,29,Pune,2025-01-14,Completed,Invested,Success,37213
+1245,22,Mumbai,2025-08-17,Rejected,Invested,Success,43669
+1246,54,Patna,2025-03-27,Completed,Invested,Success,8246
+1247,49,Delhi,2025-05-13,Completed,Not Invested,Pending,12475
+1248,26,Mumbai,2025-07-02,Completed,Invested,Success,41022
+1249,58,Bangalore,2025-03-03,Completed,Invested,Failed,16096
+1250,52,Bangalore,2025-08-07,Pending,Not Invested,Success,38453
+1251,36,Pune,2025-09-03,Completed,Invested,Success,34361
+1252,33,Pune,2025-08-18,Completed,Not Invested,Success,4380
+1253,20,Bangalore,2025-03-20,Completed,Invested,Success,43954
+1254,37,Pune,2025-05-29,Completed,Invested,Pending,44039
+1255,41,Delhi,2025-05-18,Completed,Invested,Success,43948
+1256,50,Pune,2025-11-10,Completed,Not Invested,Success,3285
+1257,41,Patna,2025-03-06,Completed,Invested,Success,22949
+1258,28,Pune,2025-01-13,Pending,Invested,Success,15299
+1259,25,Mumbai,2025-08-01,Pending,Not Invested,Success,49548
+1260,53,Delhi,2025-08-30,Pending,Invested,Success,39807
+1261,55,Mumbai,2025-08-01,Completed,Invested,Success,49284
+1262,57,Mumbai,2025-06-30,Completed,Invested,Success,47998
+1263,37,Patna,2025-06-22,Completed,Invested,Success,43833
+1264,52,Delhi,2025-06-09,Pending,Not Invested,Success,41328
+1265,42,Delhi,2025-06-13,Completed,Invested,Success,4490
+1266,52,Delhi,2025-07-07,Completed,Invested,Success,19573
+1267,42,Delhi,2025-07-10,Completed,Invested,Success,37363
+1268,46,Delhi,2025-11-04,Completed,Not Invested,Success,15049
+1269,35,Patna,2025-09-13,Completed,Invested,Success,18759
+1270,35,Pune,2025-07-02,Completed,Invested,Success,20290
+1271,19,Mumbai,2025-04-27,Pending,Invested,Failed,10479
+1272,52,Delhi,2025-10-09,Completed,Invested,Success,20816
+1273,33,Pune,2025-07-15,Completed,Invested,Success,26683
+1274,58,Pune,2025-02-03,Completed,Invested,Failed,28824
+1275,53,Mumbai,2025-02-21,Completed,Not Invested,Success,25124
+1276,50,Patna,2025-04-22,Completed,Invested,Success,38676
+1277,21,Bangalore,2025-09-09,Pending,Not Invested,Pending,20745
+1278,50,Bangalore,2025-03-23,Completed,Not Invested,Success,47205
+1279,31,Pune,2025-08-20,Pending,Invested,Success,24290
+1280,38,Mumbai,2025-08-15,Completed,Invested,Success,27256
+1281,37,Bangalore,2025-08-21,Completed,Invested,Success,3333
+1282,25,Pune,2025-08-09,Pending,Not Invested,Success,5785
+1283,24,Patna,2025-02-11,Completed,Invested,Success,10089
+1284,20,Bangalore,2025-01-21,Completed,Invested,Success,47976
+1285,34,Pune,2025-02-11,Completed,Invested,Success,14616
+1286,50,Pune,2025-04-23,Completed,Not Invested,Failed,8145
+1287,29,Delhi,2025-04-15,Pending,Not Invested,Success,45286
+1288,39,Patna,2025-07-11,Completed,Invested,Failed,29650
+1289,39,Delhi,2025-01-17,Pending,Not Invested,Failed,11389
+1290,47,Mumbai,2025-04-30,Pending,Invested,Success,30786
+1291,55,Delhi,2025-05-09,Completed,Invested,Success,38045
+1292,55,Delhi,2025-05-10,Rejected,Not Invested,Success,16494
+1293,25,Bangalore,2025-03-01,Completed,Invested,Failed,36003
+1294,44,Pune,2025-02-17,Rejected,Invested,Success,46879
+1295,44,Patna,2025-01-29,Completed,Invested,Success,25162
+1296,51,Delhi,2025-04-07,Completed,Not Invested,Success,39636
+1297,38,Patna,2025-01-10,Completed,Not Invested,Success,27139
+1298,47,Delhi,2025-08-30,Completed,Not Invested,Success,17705
+1299,50,Mumbai,2025-11-10,Completed,Not Invested,Success,33430
+1300,45,Delhi,2025-08-20,Pending,Invested,Success,8277
+1301,50,Bangalore,2025-10-04,Completed,Invested,Success,28815
+1302,22,Pune,2025-10-11,Completed,Invested,Failed,48117
+1303,36,Mumbai,2025-07-22,Pending,Invested,Success,27473
+1304,21,Delhi,2025-09-04,Completed,Invested,Pending,18816
+1305,52,Patna,2025-10-17,Rejected,Not Invested,Success,27804
+1306,34,Mumbai,2025-09-21,Pending,Invested,Success,36803
+1307,45,Mumbai,2025-08-02,Rejected,Invested,Success,31022
+1308,47,Delhi,2025-07-19,Pending,Invested,Success,22840
+1309,46,Mumbai,2025-03-20,Completed,Invested,Failed,20330
+1310,23,Patna,2025-06-22,Completed,Not Invested,Success,13903
+1311,52,Mumbai,2025-03-10,Pending,Invested,Failed,15016
+1312,58,Patna,2025-03-28,Completed,Invested,Success,19591
+1313,54,Delhi,2025-04-11,Completed,Not Invested,Success,8459
+1314,41,Pune,2025-01-08,Completed,Invested,Success,32432
+1315,46,Mumbai,2025-11-29,Rejected,Invested,Success,31054
+1316,48,Pune,2025-07-19,Completed,Invested,Success,37201
+1317,52,Patna,2025-03-28,Completed,Invested,Failed,3885
+1318,50,Mumbai,2025-02-12,Completed,Not Invested,Success,34190
+1319,38,Bangalore,2025-04-19,Completed,Not Invested,Success,10867
+1320,49,Pune,2025-06-01,Completed,Invested,Success,47005
+1321,40,Mumbai,2025-01-17,Completed,Not Invested,Success,33832
+1322,50,Pune,2025-05-13,Completed,Invested,Success,20142
+1323,20,Mumbai,2025-05-28,Pending,Invested,Success,11289
+1324,35,Delhi,2025-10-04,Completed,Invested,Success,35768
+1325,42,Pune,2025-08-20,Pending,Invested,Success,21450
+1326,59,Bangalore,2025-11-10,Pending,Invested,Success,26063
+1327,48,Bangalore,2025-08-16,Completed,Not Invested,Success,40149
+1328,20,Patna,2025-05-19,Completed,Not Invested,Success,36904
+1329,57,Mumbai,2025-07-30,Completed,Invested,Success,33491
+1330,41,Pune,2025-01-28,Pending,Invested,Success,39565
+1331,49,Patna,2025-02-20,Completed,Invested,Success,48163
+1332,39,Pune,2025-09-18,Completed,Invested,Success,850
+1333,40,Mumbai,2025-09-18,Completed,Invested,Success,18812
+1334,19,Bangalore,2025-01-08,Completed,Invested,Success,24627
+1335,44,Delhi,2025-11-16,Completed,Not Invested,Success,29353
+1336,59,Bangalore,2025-05-18,Completed,Invested,Success,38000
+1337,19,Patna,2025-02-07,Pending,Invested,Success,34285
+1338,43,Delhi,2025-04-21,Completed,Invested,Success,19110
+1339,34,Patna,2025-08-08,Completed,Invested,Success,24090
+1340,57,Mumbai,2025-08-11,Completed,Invested,Failed,29943
+1341,50,Delhi,2025-05-16,Pending,Not Invested,Success,48497
+1342,26,Patna,2025-09-13,Completed,Invested,Success,7670
+1343,56,Mumbai,2025-11-25,Pending,Not Invested,Success,13803
+1344,46,Bangalore,2025-02-18,Completed,Invested,Failed,6707
+1345,59,Mumbai,2025-10-19,Completed,Invested,Success,12816
+1346,43,Pune,2025-11-20,Completed,Invested,Pending,35687
+1347,52,Mumbai,2025-03-19,Completed,Not Invested,Success,6740
+1348,42,Mumbai,2025-04-15,Completed,Invested,Success,2393
+1349,41,Pune,2025-06-18,Completed,Not Invested,Success,14253
+1350,30,Patna,2025-08-05,Pending,Invested,Success,38590
+1351,24,Patna,2025-04-29,Completed,Not Invested,Failed,11732
+1352,53,Mumbai,2025-07-09,Completed,Invested,Success,18009
+1353,37,Pune,2025-09-12,Completed,Not Invested,Success,3617
+1354,18,Pune,2025-09-23,Completed,Invested,Success,37429
+1355,25,Bangalore,2025-05-29,Completed,Not Invested,Success,48791
+1356,33,Patna,2025-06-13,Completed,Invested,Success,4542
+1357,31,Delhi,2025-05-20,Completed,Invested,Success,37701
+1358,29,Patna,2025-09-15,Completed,Invested,Pending,27246
+1359,40,Patna,2025-09-26,Completed,Not Invested,Success,14516
+1360,32,Bangalore,2025-06-30,Completed,Invested,Success,25522
+1361,45,Delhi,2025-06-09,Completed,Not Invested,Success,35926
+1362,51,Bangalore,2025-10-15,Completed,Invested,Success,28438
+1363,19,Delhi,2025-10-15,Rejected,Invested,Success,44178
+1364,49,Mumbai,2025-08-14,Completed,Invested,Failed,36212
+1365,40,Delhi,2025-01-11,Completed,Not Invested,Success,40478
+1366,39,Bangalore,2025-01-10,Completed,Not Invested,Success,9287
+1367,42,Patna,2025-09-28,Pending,Not Invested,Success,2486
+1368,39,Delhi,2025-09-30,Pending,Invested,Pending,11442
+1369,39,Delhi,2025-07-02,Completed,Not Invested,Success,17958
+1370,59,Pune,2025-06-02,Rejected,Not Invested,Success,12661
+1371,23,Patna,2025-11-11,Completed,Invested,Success,21189
+1372,32,Mumbai,2025-11-30,Completed,Not Invested,Success,29663
+1373,54,Bangalore,2025-05-04,Pending,Not Invested,Success,36275
+1374,50,Mumbai,2025-04-24,Pending,Not Invested,Success,34237
+1375,25,Patna,2025-10-05,Completed,Not Invested,Success,9272
+1376,22,Delhi,2025-08-01,Completed,Invested,Success,36092
+1377,56,Delhi,2025-06-21,Completed,Invested,Success,1711
+1378,21,Patna,2025-10-15,Completed,Not Invested,Success,729
+1379,23,Delhi,2025-06-23,Pending,Invested,Success,49042
+1380,49,Delhi,2025-04-23,Completed,Not Invested,Success,14845
+1381,47,Delhi,2025-05-02,Completed,Not Invested,Success,36453
+1382,52,Bangalore,2025-02-01,Completed,Not Invested,Success,32319
+1383,57,Bangalore,2025-08-10,Completed,Not Invested,Success,48279
+1384,33,Pune,2025-04-29,Completed,Invested,Success,17385
+1385,30,Mumbai,2025-02-08,Completed,Invested,Success,27208
+1386,59,Patna,2025-09-25,Rejected,Invested,Pending,548
+1387,47,Patna,2025-08-21,Pending,Invested,Success,20450
+1388,36,Patna,2025-01-18,Completed,Invested,Failed,15673
+1389,34,Pune,2025-05-29,Pending,Invested,Success,34237
+1390,36,Bangalore,2025-05-29,Pending,Not Invested,Success,28536
+1391,45,Pune,2025-05-06,Pending,Not Invested,Success,47821
+1392,43,Patna,2025-10-29,Completed,Invested,Success,6320
+1393,54,Mumbai,2025-08-26,Completed,Invested,Success,14792
+1394,43,Delhi,2025-05-15,Completed,Not Invested,Success,3552
+1395,40,Bangalore,2025-05-31,Completed,Invested,Failed,44877
+1396,26,Bangalore,2025-08-24,Completed,Invested,Success,24281
+1397,29,Pune,2025-08-12,Completed,Invested,Success,2802
+1398,18,Bangalore,2025-07-22,Completed,Invested,Success,2783
+1399,18,Patna,2025-09-13,Pending,Invested,Success,48653
+1400,51,Patna,2025-03-27,Completed,Not Invested,Success,43067
+1401,49,Pune,2025-05-30,Completed,Invested,Success,16120
+1402,42,Patna,2025-08-23,Rejected,Invested,Failed,30961
+1403,57,Mumbai,2025-01-22,Rejected,Invested,Success,21250
+1404,18,Pune,2025-10-12,Pending,Invested,Success,33390
+1405,33,Mumbai,2025-09-26,Rejected,Not Invested,Success,23683
+1406,56,Delhi,2025-09-15,Completed,Not Invested,Success,9972
+1407,22,Mumbai,2025-01-29,Rejected,Not Invested,Success,4227
+1408,39,Delhi,2025-08-01,Completed,Invested,Success,47000
+1409,46,Delhi,2025-10-10,Completed,Not Invested,Success,26023
+1410,20,Mumbai,2025-02-19,Completed,Not Invested,Success,31266
+1411,29,Pune,2025-04-05,Completed,Not Invested,Success,38226
+1412,43,Patna,2025-03-29,Completed,Invested,Pending,1024
+1413,33,Patna,2025-02-13,Completed,Invested,Success,9579
+1414,54,Delhi,2025-10-05,Pending,Invested,Success,8899
+1415,39,Delhi,2025-06-20,Completed,Not Invested,Success,27870
+1416,46,Pune,2025-07-08,Completed,Invested,Success,17032
+1417,31,Bangalore,2025-07-03,Pending,Invested,Success,17321
+1418,45,Mumbai,2025-01-03,Completed,Not Invested,Success,43662
+1419,22,Delhi,2025-07-10,Completed,Not Invested,Success,4249
+1420,47,Patna,2025-04-28,Completed,Not Invested,Success,11853
+1421,22,Pune,2025-01-19,Completed,Invested,Success,47277
+1422,29,Mumbai,2025-01-23,Completed,Not Invested,Success,28977
+1423,33,Pune,2025-01-30,Rejected,Invested,Failed,25070
+1424,43,Mumbai,2025-10-22,Completed,Invested,Failed,21337
+1425,43,Mumbai,2025-04-18,Completed,Invested,Success,11937
+1426,38,Delhi,2025-10-08,Pending,Invested,Success,38604
+1427,56,Pune,2025-05-08,Pending,Invested,Success,5051
+1428,53,Pune,2025-08-17,Completed,Not Invested,Pending,3323
+1429,50,Patna,2025-04-21,Completed,Invested,Success,13416
+1430,47,Patna,2025-05-16,Completed,Not Invested,Pending,15667
+1431,54,Delhi,2025-07-05,Completed,Invested,Success,41945
+1432,40,Delhi,2025-05-24,Completed,Invested,Success,48136
+1433,27,Bangalore,2025-03-13,Completed,Invested,Success,8891
+1434,22,Patna,2025-05-09,Rejected,Invested,Pending,13158
+1435,53,Mumbai,2025-09-18,Completed,Invested,Failed,30185
+1436,51,Pune,2025-01-03,Completed,Invested,Success,23880
+1437,48,Delhi,2025-04-14,Completed,Invested,Success,42931
+1438,27,Pune,2025-08-12,Completed,Invested,Success,29419
+1439,36,Pune,2025-11-16,Completed,Invested,Success,2811
+1440,49,Bangalore,2025-01-10,Completed,Not Invested,Success,40493
+1441,18,Patna,2025-10-29,Pending,Invested,Success,44833
+1442,22,Delhi,2025-08-19,Completed,Not Invested,Success,43538
+1443,21,Pune,2025-08-07,Completed,Not Invested,Success,14060
+1444,33,Delhi,2025-03-07,Completed,Not Invested,Success,49233
+1445,41,Mumbai,2025-04-22,Completed,Not Invested,Success,39053
+1446,33,Bangalore,2025-01-13,Completed,Invested,Success,26493
+1447,19,Mumbai,2025-03-27,Completed,Not Invested,Success,30992
+1448,45,Delhi,2025-08-22,Completed,Not Invested,Success,21481
+1449,49,Delhi,2025-03-31,Completed,Invested,Success,24643
+1450,44,Patna,2025-11-10,Pending,Invested,Success,12567
+1451,37,Pune,2025-02-23,Rejected,Invested,Success,24416
+1452,41,Pune,2025-01-12,Pending,Not Invested,Success,42008
+1453,29,Mumbai,2025-07-28,Pending,Not Invested,Success,46921
+1454,52,Bangalore,2025-01-14,Completed,Invested,Success,4315
+1455,50,Pune,2025-05-01,Rejected,Invested,Failed,32336
+1456,50,Patna,2025-01-20,Completed,Invested,Failed,37977
+1457,54,Mumbai,2025-03-16,Rejected,Invested,Success,37775
+1458,29,Mumbai,2025-08-31,Rejected,Not Invested,Success,39843
+1459,20,Patna,2025-08-11,Pending,Invested,Success,5273
+1460,18,Bangalore,2025-03-11,Rejected,Invested,Pending,12946
+1461,50,Patna,2025-11-08,Completed,Invested,Success,31233
+1462,57,Bangalore,2025-07-30,Completed,Not Invested,Success,10964
+1463,27,Patna,2025-04-11,Completed,Invested,Success,49132
+1464,46,Patna,2025-07-05,Completed,Not Invested,Success,22076
+1465,30,Delhi,2025-05-12,Completed,Invested,Success,3820
+1466,29,Mumbai,2025-04-21,Completed,Invested,Success,11250
+1467,48,Patna,2025-05-12,Rejected,Invested,Success,37966
+1468,19,Patna,2025-01-20,Completed,Invested,Success,27072
+1469,52,Pune,2025-01-24,Pending,Invested,Success,18448
+1470,40,Mumbai,2025-08-15,Rejected,Not Invested,Success,39326
+1471,34,Pune,2025-06-03,Rejected,Not Invested,Failed,24015
+1472,43,Mumbai,2025-10-20,Rejected,Not Invested,Success,28367
+1473,25,Pune,2025-08-18,Completed,Invested,Success,1226
+1474,46,Patna,2025-11-06,Rejected,Not Invested,Success,26320
+1475,43,Patna,2025-07-21,Pending,Invested,Success,7197
+1476,27,Delhi,2025-02-07,Completed,Invested,Pending,45178
+1477,43,Pune,2025-09-17,Completed,Invested,Success,42525
+1478,51,Bangalore,2025-07-07,Pending,Invested,Failed,13463
+1479,58,Delhi,2025-02-26,Completed,Not Invested,Success,49934
+1480,24,Pune,2025-01-20,Completed,Invested,Failed,1581
+1481,21,Pune,2025-09-30,Completed,Invested,Success,20769
+1482,28,Delhi,2025-04-29,Completed,Not Invested,Success,11276
+1483,46,Patna,2025-03-12,Completed,Invested,Success,32316
+1484,53,Pune,2025-01-04,Pending,Invested,Failed,14696
+1485,42,Patna,2025-08-09,Completed,Invested,Failed,42612
+1486,38,Delhi,2025-01-14,Completed,Not Invested,Success,16458
+1487,53,Patna,2025-01-03,Completed,Not Invested,Failed,23869
+1488,27,Mumbai,2025-08-04,Completed,Invested,Success,12189
+1489,54,Bangalore,2025-08-17,Rejected,Invested,Success,17831
+1490,26,Pune,2025-07-05,Completed,Invested,Success,38028
+1491,41,Bangalore,2025-02-24,Completed,Not Invested,Success,13936
+1492,52,Patna,2025-09-11,Completed,Invested,Success,566
+1493,52,Pune,2025-01-24,Completed,Invested,Success,31225
+1494,53,Patna,2025-06-11,Pending,Invested,Success,25712
+1495,35,Mumbai,2025-06-07,Pending,Invested,Success,33832
+1496,56,Delhi,2025-03-23,Completed,Invested,Success,25901
+1497,49,Pune,2025-06-08,Completed,Not Invested,Success,13893
+1498,41,Mumbai,2025-07-07,Completed,Invested,Success,4170
+1499,40,Mumbai,2025-03-01,Completed,Invested,Success,26101
+1500,49,Pune,2025-11-01,Completed,Not Invested,Success,2751
+1501,54,Patna,2025-11-15,Completed,Not Invested,Success,46217
+1502,29,Mumbai,2025-07-30,Completed,Invested,Success,34072
+1503,30,Bangalore,2025-06-01,Completed,Invested,Success,27527
+1504,40,Mumbai,2025-04-19,Rejected,Invested,Success,32346
+1505,42,Patna,2025-03-17,Rejected,Not Invested,Success,21515
+1506,52,Patna,2025-01-30,Completed,Invested,Success,10083
+1507,58,Bangalore,2025-11-10,Pending,Not Invested,Success,23604
+1508,47,Mumbai,2025-04-27,Completed,Not Invested,Success,12724
+1509,34,Patna,2025-07-11,Completed,Invested,Pending,39284
+1510,37,Pune,2025-01-19,Pending,Invested,Pending,31336
+1511,42,Delhi,2025-06-22,Rejected,Invested,Success,29799
+1512,39,Delhi,2025-08-16,Rejected,Invested,Success,13536
+1513,30,Delhi,2025-07-02,Completed,Invested,Success,20433
+1514,36,Mumbai,2025-04-23,Completed,Not Invested,Success,12892
+1515,53,Bangalore,2025-07-02,Pending,Not Invested,Failed,8438
+1516,29,Patna,2025-05-26,Completed,Invested,Success,4641
+1517,58,Pune,2025-11-15,Completed,Not Invested,Success,23850
+1518,36,Pune,2025-04-26,Completed,Invested,Success,10046
+1519,29,Mumbai,2025-04-23,Completed,Invested,Pending,5835
+1520,26,Delhi,2025-09-08,Completed,Invested,Success,5577
+1521,24,Mumbai,2025-09-08,Completed,Not Invested,Success,46515
+1522,45,Bangalore,2025-10-30,Rejected,Not Invested,Success,6111
+1523,31,Bangalore,2025-11-09,Completed,Not Invested,Success,41357
+1524,48,Patna,2025-04-28,Completed,Invested,Success,36160
+1525,36,Patna,2025-10-28,Completed,Invested,Success,6077
+1526,33,Bangalore,2025-06-10,Completed,Invested,Failed,20502
+1527,22,Bangalore,2025-07-17,Completed,Invested,Failed,39951
+1528,52,Bangalore,2025-09-17,Completed,Not Invested,Failed,34775
+1529,29,Mumbai,2025-05-28,Pending,Not Invested,Success,49603
+1530,42,Bangalore,2025-08-28,Completed,Not Invested,Success,29147
+1531,38,Pune,2025-02-16,Rejected,Invested,Success,35331
+1532,53,Delhi,2025-07-17,Completed,Invested,Success,35268
+1533,40,Bangalore,2025-02-16,Completed,Invested,Success,31462
+1534,33,Delhi,2025-03-19,Completed,Invested,Success,48834
+1535,56,Mumbai,2025-05-04,Completed,Invested,Success,30083
+1536,59,Delhi,2025-03-16,Pending,Not Invested,Success,1794
+1537,56,Mumbai,2025-05-17,Completed,Not Invested,Success,15596
+1538,31,Pune,2025-03-31,Completed,Invested,Success,37333
+1539,48,Mumbai,2025-11-21,Pending,Invested,Success,47358
+1540,22,Mumbai,2025-03-02,Rejected,Invested,Success,27828
+1541,52,Patna,2025-05-18,Pending,Invested,Success,24898
+1542,40,Bangalore,2025-02-19,Completed,Not Invested,Success,18206
+1543,46,Bangalore,2025-09-16,Pending,Invested,Success,22840
+1544,28,Pune,2025-04-17,Completed,Invested,Success,19325
+1545,35,Pune,2025-04-23,Completed,Invested,Success,17982
+1546,29,Bangalore,2025-09-11,Completed,Not Invested,Success,9818
+1547,26,Patna,2025-04-28,Completed,Invested,Success,41756
+1548,27,Bangalore,2025-07-17,Completed,Invested,Success,44509
+1549,34,Patna,2025-02-20,Completed,Invested,Success,43685
+1550,55,Pune,2025-09-02,Pending,Not Invested,Success,16074
+1551,24,Delhi,2025-02-04,Completed,Not Invested,Success,48570
+1552,30,Pune,2025-10-29,Completed,Invested,Success,15150
+1553,57,Pune,2025-03-10,Completed,Not Invested,Success,46618
+1554,59,Mumbai,2025-11-16,Rejected,Not Invested,Failed,29430
+1555,26,Mumbai,2025-02-18,Completed,Not Invested,Success,20671
+1556,44,Mumbai,2025-03-15,Completed,Not Invested,Success,35364
+1557,19,Mumbai,2025-07-11,Pending,Not Invested,Success,12301
+1558,22,Patna,2025-09-18,Pending,Invested,Success,22872
+1559,46,Bangalore,2025-03-11,Completed,Not Invested,Success,17059
+1560,54,Delhi,2025-03-31,Completed,Invested,Success,32834
+1561,55,Pune,2025-09-17,Pending,Not Invested,Success,40437
+1562,36,Patna,2025-05-06,Completed,Invested,Success,13788
+1563,25,Delhi,2025-08-19,Completed,Not Invested,Success,22898
+1564,18,Patna,2025-10-22,Pending,Not Invested,Success,11194
+1565,39,Patna,2025-05-09,Completed,Invested,Success,12691
+1566,34,Pune,2025-10-07,Completed,Not Invested,Success,18551
+1567,24,Bangalore,2025-11-09,Completed,Invested,Success,11237
+1568,42,Mumbai,2025-04-10,Completed,Not Invested,Failed,25751
+1569,21,Bangalore,2025-11-22,Completed,Invested,Success,5647
+1570,53,Pune,2025-10-24,Pending,Invested,Success,20143
+1571,23,Pune,2025-07-01,Completed,Not Invested,Success,39467
+1572,48,Pune,2025-06-23,Completed,Invested,Success,33814
+1573,36,Delhi,2025-11-12,Completed,Not Invested,Failed,38499
+1574,56,Bangalore,2025-07-07,Completed,Invested,Success,41233
+1575,44,Bangalore,2025-02-26,Rejected,Invested,Pending,18967
+1576,27,Patna,2025-01-31,Completed,Invested,Success,35308
+1577,43,Patna,2025-03-25,Completed,Invested,Success,2252
+1578,36,Patna,2025-06-01,Completed,Invested,Success,2349
+1579,56,Pune,2025-02-05,Completed,Invested,Failed,3142
+1580,20,Bangalore,2025-08-01,Completed,Invested,Success,2100
+1581,30,Pune,2025-04-16,Pending,Invested,Success,47219
+1582,45,Delhi,2025-08-08,Rejected,Not Invested,Success,21286
+1583,37,Patna,2025-06-12,Completed,Not Invested,Success,45065
+1584,45,Pune,2025-08-08,Completed,Invested,Failed,20683
+1585,25,Pune,2025-09-27,Pending,Not Invested,Success,1632
+1586,58,Delhi,2025-04-30,Pending,Invested,Success,38759
+1587,56,Mumbai,2025-07-01,Completed,Not Invested,Success,31576
+1588,18,Bangalore,2025-04-16,Completed,Not Invested,Success,39063
+1589,20,Mumbai,2025-08-05,Completed,Not Invested,Pending,27191
+1590,30,Patna,2025-07-24,Pending,Invested,Success,43799
+1591,45,Pune,2025-03-11,Pending,Not Invested,Success,11431
+1592,42,Delhi,2025-02-13,Completed,Invested,Failed,8133
+1593,50,Delhi,2025-11-25,Completed,Not Invested,Success,38277
+1594,55,Bangalore,2025-10-28,Rejected,Invested,Success,35381
+1595,23,Mumbai,2025-08-16,Pending,Not Invested,Success,1544
+1596,49,Bangalore,2025-07-03,Rejected,Not Invested,Success,47191
+1597,38,Pune,2025-04-17,Pending,Not Invested,Success,35699
+1598,33,Bangalore,2025-03-25,Completed,Invested,Failed,24863
+1599,38,Delhi,2025-09-07,Completed,Not Invested,Success,47194
+1600,28,Delhi,2025-01-21,Completed,Invested,Success,2082
+1601,54,Patna,2025-07-15,Completed,Not Invested,Pending,14874
+1602,53,Patna,2025-06-27,Completed,Invested,Success,1808
+1603,52,Pune,2025-01-07,Pending,Invested,Success,21801
+1604,36,Mumbai,2025-03-11,Completed,Invested,Success,9293
+1605,37,Bangalore,2025-05-07,Pending,Invested,Failed,2120
+1606,35,Pune,2025-06-09,Completed,Invested,Success,30383
+1607,58,Patna,2025-09-05,Rejected,Invested,Success,38034
+1608,31,Bangalore,2025-07-22,Completed,Invested,Success,38460
+1609,32,Patna,2025-05-28,Completed,Not Invested,Success,39890
+1610,48,Bangalore,2025-05-23,Completed,Not Invested,Success,6593
+1611,18,Mumbai,2025-07-18,Completed,Invested,Success,49752
+1612,20,Pune,2025-06-03,Pending,Invested,Success,22759
+1613,33,Bangalore,2025-05-22,Pending,Invested,Success,21155
+1614,40,Delhi,2025-11-09,Completed,Invested,Failed,33505
+1615,28,Delhi,2025-06-14,Completed,Not Invested,Success,32129
+1616,29,Bangalore,2025-11-10,Completed,Not Invested,Success,24110
+1617,27,Bangalore,2025-01-21,Completed,Invested,Success,22102
+1618,49,Bangalore,2025-03-23,Rejected,Invested,Success,20909
+1619,33,Delhi,2025-03-10,Pending,Invested,Success,11610
+1620,25,Delhi,2025-05-11,Completed,Not Invested,Success,6573
+1621,55,Bangalore,2025-03-28,Pending,Not Invested,Success,35810
+1622,29,Patna,2025-08-06,Completed,Invested,Success,15782
+1623,41,Patna,2025-11-01,Rejected,Invested,Success,10695
+1624,45,Mumbai,2025-06-10,Completed,Not Invested,Success,2037
+1625,25,Pune,2025-06-27,Pending,Not Invested,Success,17638
+1626,45,Patna,2025-04-27,Pending,Invested,Success,44828
+1627,53,Delhi,2025-07-15,Completed,Invested,Success,46702
+1628,43,Patna,2025-11-23,Pending,Invested,Success,40664
+1629,25,Mumbai,2025-03-27,Completed,Invested,Success,24707
+1630,45,Mumbai,2025-10-16,Completed,Invested,Success,21119
+1631,45,Pune,2025-03-22,Completed,Invested,Success,25345
+1632,54,Patna,2025-06-01,Rejected,Invested,Success,24810
+1633,58,Delhi,2025-03-02,Pending,Invested,Success,38399
+1634,53,Delhi,2025-03-02,Pending,Not Invested,Success,31062
+1635,44,Bangalore,2025-01-28,Pending,Invested,Pending,28536
+1636,34,Delhi,2025-02-12,Completed,Invested,Success,9197
+1637,26,Pune,2025-06-18,Rejected,Invested,Pending,18013
+1638,50,Pune,2025-03-27,Completed,Invested,Success,43539
+1639,37,Delhi,2025-06-26,Completed,Not Invested,Success,3645
+1640,30,Delhi,2025-01-17,Completed,Invested,Failed,28318
+1641,45,Bangalore,2025-04-08,Pending,Invested,Success,31044
+1642,46,Delhi,2025-07-17,Pending,Not Invested,Success,13600
+1643,30,Bangalore,2025-04-08,Completed,Invested,Success,20604
+1644,52,Bangalore,2025-03-06,Completed,Not Invested,Success,4567
+1645,23,Delhi,2025-11-26,Pending,Invested,Success,37463
+1646,35,Mumbai,2025-01-05,Completed,Invested,Success,31228
+1647,22,Mumbai,2025-01-02,Pending,Invested,Success,32817
+1648,42,Bangalore,2025-01-22,Rejected,Invested,Success,31916
+1649,19,Delhi,2025-04-22,Completed,Not Invested,Pending,42512
+1650,27,Mumbai,2025-02-26,Completed,Not Invested,Success,40549
+1651,47,Delhi,2025-03-07,Pending,Invested,Success,3009
+1652,22,Delhi,2025-11-26,Pending,Invested,Success,21900
+1653,50,Delhi,2025-04-08,Completed,Not Invested,Success,48770
+1654,18,Patna,2025-05-24,Rejected,Not Invested,Success,7033
+1655,35,Delhi,2025-05-05,Completed,Invested,Success,15170
+1656,49,Patna,2025-06-16,Completed,Invested,Success,4432
+1657,28,Bangalore,2025-03-27,Pending,Invested,Success,47863
+1658,38,Mumbai,2025-03-17,Pending,Not Invested,Success,46309
+1659,43,Mumbai,2025-10-21,Completed,Invested,Pending,38828
+1660,42,Mumbai,2025-02-28,Pending,Invested,Success,37284
+1661,39,Mumbai,2025-05-18,Completed,Not Invested,Success,24223
+1662,44,Mumbai,2025-04-09,Completed,Invested,Success,1219
+1663,30,Mumbai,2025-07-11,Completed,Invested,Success,574
+1664,50,Mumbai,2025-08-31,Pending,Invested,Failed,26998
+1665,51,Bangalore,2025-11-15,Completed,Invested,Success,31845
+1666,58,Delhi,2025-02-18,Completed,Invested,Success,21041
+1667,52,Pune,2025-02-01,Completed,Invested,Success,46429
+1668,18,Patna,2025-10-04,Pending,Invested,Success,35417
+1669,38,Pune,2025-01-20,Completed,Invested,Success,26528
+1670,23,Pune,2025-06-03,Pending,Not Invested,Success,30045
+1671,45,Delhi,2025-03-09,Completed,Not Invested,Failed,14533
+1672,34,Delhi,2025-08-02,Completed,Invested,Success,32173
+1673,22,Delhi,2025-05-23,Completed,Invested,Failed,31474
+1674,48,Mumbai,2025-08-20,Pending,Invested,Success,23597
+1675,22,Bangalore,2025-08-01,Rejected,Invested,Success,37475
+1676,55,Mumbai,2025-03-20,Completed,Invested,Success,28108
+1677,20,Bangalore,2025-08-02,Completed,Not Invested,Success,24025
+1678,40,Bangalore,2025-04-26,Completed,Invested,Success,15543
+1679,54,Pune,2025-04-02,Completed,Invested,Success,42346
+1680,54,Pune,2025-09-27,Completed,Invested,Success,12225
+1681,27,Bangalore,2025-06-17,Completed,Not Invested,Success,37204
+1682,27,Bangalore,2025-02-27,Completed,Invested,Success,42575
+1683,36,Mumbai,2025-10-11,Completed,Not Invested,Success,37883
+1684,34,Mumbai,2025-01-26,Completed,Invested,Success,29983
+1685,38,Pune,2025-03-07,Pending,Not Invested,Success,7765
+1686,31,Delhi,2025-09-05,Completed,Not Invested,Success,23263
+1687,26,Bangalore,2025-09-11,Completed,Invested,Success,10616
+1688,18,Mumbai,2025-02-13,Pending,Invested,Failed,16233
+1689,30,Pune,2025-04-07,Completed,Invested,Success,47160
+1690,21,Mumbai,2025-02-11,Completed,Invested,Success,26002
+1691,18,Bangalore,2025-08-15,Completed,Not Invested,Pending,37920
+1692,57,Bangalore,2025-09-19,Completed,Not Invested,Success,43741
+1693,49,Patna,2025-06-16,Completed,Not Invested,Failed,9747
+1694,51,Delhi,2025-10-06,Completed,Not Invested,Success,24340
+1695,45,Patna,2025-03-30,Rejected,Invested,Success,21558
+1696,48,Pune,2025-06-27,Completed,Invested,Success,35429
+1697,25,Mumbai,2025-07-16,Completed,Not Invested,Success,19135
+1698,56,Pune,2025-11-03,Completed,Invested,Success,26128
+1699,43,Bangalore,2025-09-24,Completed,Not Invested,Success,31862
+1700,51,Patna,2025-09-25,Completed,Invested,Success,21453
+1701,20,Patna,2025-03-15,Pending,Invested,Success,19628
+1702,29,Patna,2025-01-08,Completed,Not Invested,Success,47856
+1703,18,Pune,2025-10-24,Completed,Invested,Success,12561
+1704,22,Bangalore,2025-06-13,Completed,Not Invested,Success,6541
+1705,47,Mumbai,2025-03-26,Completed,Not Invested,Success,13173
+1706,47,Mumbai,2025-03-13,Rejected,Not Invested,Pending,21559
+1707,34,Pune,2025-02-24,Completed,Not Invested,Success,34828
+1708,40,Patna,2025-02-16,Completed,Invested,Failed,45222
+1709,32,Delhi,2025-08-26,Completed,Not Invested,Success,18048
+1710,54,Pune,2025-04-14,Rejected,Invested,Success,15578
+1711,38,Pune,2025-07-29,Completed,Invested,Success,5919
+1712,31,Bangalore,2025-02-11,Completed,Not Invested,Success,35990
+1713,19,Mumbai,2025-11-12,Pending,Invested,Success,11050
+1714,28,Pune,2025-09-25,Pending,Invested,Success,30837
+1715,56,Pune,2025-09-20,Completed,Invested,Success,1968
+1716,55,Patna,2025-09-16,Completed,Invested,Success,24809
+1717,51,Patna,2025-10-10,Completed,Not Invested,Success,1308
+1718,55,Delhi,2025-04-24,Completed,Invested,Success,25247
+1719,51,Bangalore,2025-02-09,Completed,Not Invested,Success,7219
+1720,35,Delhi,2025-08-08,Completed,Not Invested,Success,16863
+1721,47,Patna,2025-05-09,Completed,Not Invested,Success,29218
+1722,32,Mumbai,2025-01-08,Completed,Invested,Success,29301
+1723,44,Patna,2025-04-11,Completed,Not Invested,Success,43859
+1724,51,Bangalore,2025-06-25,Rejected,Invested,Success,38341
+1725,55,Patna,2025-04-17,Completed,Not Invested,Success,8512
+1726,50,Bangalore,2025-04-11,Completed,Invested,Success,18529
+1727,41,Bangalore,2025-09-17,Completed,Not Invested,Success,47160
+1728,32,Bangalore,2025-09-03,Rejected,Not Invested,Success,41517
+1729,47,Bangalore,2025-10-02,Completed,Invested,Failed,48415
+1730,59,Bangalore,2025-02-01,Completed,Invested,Failed,1267
+1731,34,Mumbai,2025-05-17,Completed,Not Invested,Success,4395
+1732,22,Delhi,2025-01-12,Completed,Invested,Success,43468
+1733,46,Pune,2025-10-29,Completed,Not Invested,Success,40597
+1734,21,Delhi,2025-01-16,Completed,Invested,Success,15832
+1735,27,Bangalore,2025-05-09,Completed,Invested,Success,15121
+1736,34,Mumbai,2025-03-04,Rejected,Not Invested,Success,11834
+1737,27,Patna,2025-04-19,Completed,Not Invested,Failed,18674
+1738,34,Mumbai,2025-01-21,Completed,Not Invested,Success,34153
+1739,37,Bangalore,2025-06-07,Pending,Invested,Success,41002
+1740,41,Mumbai,2025-09-26,Completed,Not Invested,Success,37174
+1741,22,Mumbai,2025-06-11,Completed,Invested,Success,37760
+1742,51,Bangalore,2025-09-17,Completed,Not Invested,Success,42998
+1743,23,Mumbai,2025-04-12,Completed,Not Invested,Pending,2573
+1744,19,Pune,2025-08-11,Pending,Invested,Success,49964
+1745,30,Pune,2025-02-28,Rejected,Invested,Success,6769
+1746,28,Mumbai,2025-09-04,Completed,Invested,Success,17694
+1747,40,Patna,2025-05-08,Completed,Not Invested,Success,27311
+1748,33,Bangalore,2025-10-10,Rejected,Invested,Success,7341
+1749,48,Pune,2025-11-21,Pending,Not Invested,Success,44223
+1750,28,Patna,2025-01-25,Pending,Invested,Success,35300
+1751,33,Mumbai,2025-05-11,Completed,Not Invested,Success,10199
+1752,25,Patna,2025-07-15,Completed,Not Invested,Success,46005
+1753,21,Delhi,2025-10-08,Pending,Invested,Success,11262
+1754,57,Pune,2025-06-03,Completed,Invested,Success,40397
+1755,21,Mumbai,2025-05-13,Completed,Invested,Success,42056
+1756,42,Bangalore,2025-08-15,Completed,Not Invested,Success,2647
+1757,20,Mumbai,2025-07-08,Completed,Not Invested,Success,33883
+1758,49,Bangalore,2025-09-22,Completed,Invested,Success,34215
+1759,20,Mumbai,2025-05-14,Completed,Not Invested,Success,38945
+1760,44,Patna,2025-07-30,Rejected,Invested,Success,41134
+1761,46,Patna,2025-03-01,Completed,Invested,Success,2513
+1762,49,Patna,2025-08-01,Pending,Not Invested,Success,20581
+1763,36,Delhi,2025-08-04,Completed,Invested,Success,17374
+1764,38,Bangalore,2025-08-14,Completed,Invested,Success,38255
+1765,22,Patna,2025-05-11,Rejected,Invested,Success,9233
+1766,35,Delhi,2025-03-17,Completed,Invested,Success,9979
+1767,45,Bangalore,2025-10-13,Completed,Invested,Success,10325
+1768,59,Mumbai,2025-10-04,Completed,Invested,Success,21804
+1769,39,Delhi,2025-06-05,Completed,Not Invested,Success,36194
+1770,38,Pune,2025-09-05,Pending,Invested,Success,40550
+1771,23,Delhi,2025-08-06,Rejected,Invested,Success,16135
+1772,18,Delhi,2025-07-09,Completed,Invested,Success,49115
+1773,22,Bangalore,2025-06-12,Completed,Invested,Success,21260
+1774,58,Mumbai,2025-06-29,Completed,Not Invested,Success,9990
+1775,29,Pune,2025-02-03,Pending,Not Invested,Success,21752
+1776,43,Patna,2025-02-10,Completed,Invested,Success,40254
+1777,51,Patna,2025-11-03,Completed,Not Invested,Success,7362
+1778,31,Delhi,2025-11-10,Completed,Invested,Pending,45427
+1779,43,Bangalore,2025-03-16,Completed,Invested,Pending,4923
+1780,44,Bangalore,2025-10-06,Completed,Invested,Failed,10950
+1781,26,Patna,2025-06-25,Pending,Invested,Success,41427
+1782,43,Pune,2025-05-30,Completed,Invested,Success,35341
+1783,39,Mumbai,2025-09-30,Completed,Not Invested,Success,23054
+1784,47,Pune,2025-11-21,Pending,Invested,Success,32326
+1785,34,Mumbai,2025-04-18,Pending,Not Invested,Success,43379
+1786,43,Patna,2025-05-19,Completed,Invested,Success,7325
+1787,53,Mumbai,2025-09-28,Completed,Invested,Success,43920
+1788,18,Bangalore,2025-10-16,Completed,Not Invested,Success,12954
+1789,25,Delhi,2025-07-31,Completed,Invested,Success,24751
+1790,52,Delhi,2025-09-29,Completed,Invested,Failed,21148
+1791,32,Patna,2025-03-07,Completed,Not Invested,Success,41236
+1792,39,Bangalore,2025-09-05,Completed,Not Invested,Success,25030
+1793,31,Pune,2025-06-05,Pending,Not Invested,Failed,13016
+1794,43,Bangalore,2025-02-16,Completed,Not Invested,Success,47558
+1795,45,Delhi,2025-07-20,Completed,Not Invested,Success,41044
+1796,40,Delhi,2025-05-28,Completed,Not Invested,Success,9058
+1797,31,Bangalore,2025-05-04,Rejected,Invested,Success,9219
+1798,41,Bangalore,2025-01-01,Pending,Invested,Failed,5386
+1799,19,Delhi,2025-09-04,Pending,Invested,Success,28685
+1800,43,Pune,2025-05-08,Pending,Invested,Success,37887
+1801,31,Patna,2025-07-10,Rejected,Not Invested,Success,22075
+1802,24,Patna,2025-03-08,Completed,Not Invested,Success,47224
+1803,20,Bangalore,2025-01-04,Completed,Invested,Pending,43613
+1804,40,Patna,2025-10-30,Completed,Invested,Success,40143
+1805,35,Delhi,2025-10-21,Pending,Not Invested,Success,10600
+1806,55,Delhi,2025-05-23,Pending,Invested,Success,8356
+1807,52,Bangalore,2025-07-10,Completed,Not Invested,Success,38669
+1808,32,Bangalore,2025-01-21,Completed,Invested,Failed,29304
+1809,42,Bangalore,2025-08-15,Completed,Invested,Success,36290
+1810,54,Pune,2025-11-09,Rejected,Invested,Success,31488
+1811,45,Patna,2025-04-27,Completed,Invested,Success,44943
+1812,27,Bangalore,2025-10-29,Completed,Not Invested,Success,11412
+1813,56,Mumbai,2025-05-22,Completed,Not Invested,Success,39006
+1814,34,Mumbai,2025-02-08,Completed,Not Invested,Failed,48394
+1815,56,Delhi,2025-09-09,Pending,Invested,Success,22868
+1816,39,Patna,2025-11-29,Completed,Invested,Failed,2270
+1817,43,Bangalore,2025-07-26,Pending,Not Invested,Success,12805
+1818,42,Mumbai,2025-07-29,Completed,Not Invested,Success,10469
+1819,34,Patna,2025-04-25,Completed,Invested,Success,12904
+1820,30,Delhi,2025-08-13,Completed,Invested,Success,9489
+1821,37,Pune,2025-05-14,Pending,Not Invested,Failed,36483
+1822,42,Patna,2025-09-08,Completed,Invested,Success,45248
+1823,21,Patna,2025-08-07,Completed,Invested,Success,39962
+1824,27,Pune,2025-04-01,Completed,Invested,Success,19860
+1825,20,Patna,2025-02-15,Rejected,Invested,Success,20621
+1826,58,Delhi,2025-02-07,Completed,Not Invested,Success,26787
+1827,35,Delhi,2025-05-22,Pending,Not Invested,Success,43929
+1828,53,Pune,2025-04-10,Completed,Invested,Success,34660
+1829,39,Bangalore,2025-11-24,Completed,Invested,Success,7289
+1830,51,Mumbai,2025-07-09,Completed,Invested,Success,27681
+1831,25,Bangalore,2025-02-04,Completed,Invested,Success,14885
+1832,57,Patna,2025-05-27,Completed,Invested,Success,17561
+1833,36,Mumbai,2025-01-30,Completed,Not Invested,Success,605
+1834,59,Pune,2025-11-30,Completed,Invested,Pending,44747
+1835,58,Pune,2025-03-25,Rejected,Invested,Success,21637
+1836,54,Mumbai,2025-10-08,Completed,Invested,Success,35214
+1837,23,Delhi,2025-09-27,Pending,Invested,Success,6044
+1838,43,Mumbai,2025-06-03,Completed,Invested,Success,13775
+1839,51,Patna,2025-04-12,Completed,Invested,Success,40253
+1840,23,Delhi,2025-08-03,Completed,Not Invested,Success,35050
+1841,54,Pune,2025-05-30,Completed,Invested,Success,20141
+1842,50,Mumbai,2025-03-24,Completed,Invested,Success,6713
+1843,39,Bangalore,2025-04-20,Completed,Not Invested,Success,14985
+1844,38,Bangalore,2025-10-02,Completed,Not Invested,Success,16105
+1845,23,Patna,2025-07-20,Completed,Invested,Failed,38137
+1846,23,Bangalore,2025-10-11,Pending,Not Invested,Success,20890
+1847,21,Mumbai,2025-06-22,Pending,Invested,Success,10367
+1848,47,Mumbai,2025-11-23,Completed,Invested,Failed,4481
+1849,28,Bangalore,2025-07-25,Completed,Invested,Success,9993
+1850,47,Mumbai,2025-03-04,Completed,Not Invested,Success,6182
+1851,48,Patna,2025-03-14,Completed,Not Invested,Success,6282
+1852,41,Delhi,2025-09-08,Completed,Invested,Failed,30299
+1853,26,Patna,2025-05-04,Completed,Invested,Success,42405
+1854,20,Patna,2025-05-01,Completed,Not Invested,Failed,17484
+1855,48,Mumbai,2025-10-02,Completed,Invested,Success,46280
+1856,57,Delhi,2025-04-30,Completed,Invested,Success,23260
+1857,54,Mumbai,2025-11-13,Pending,Not Invested,Failed,26493
+1858,53,Pune,2025-06-13,Pending,Not Invested,Success,2024
+1859,41,Mumbai,2025-10-13,Completed,Not Invested,Success,49902
+1860,48,Mumbai,2025-09-22,Rejected,Not Invested,Success,26620
+1861,23,Mumbai,2025-11-16,Rejected,Invested,Success,578
+1862,19,Delhi,2025-06-10,Completed,Not Invested,Failed,36391
+1863,37,Mumbai,2025-11-04,Completed,Not Invested,Success,25973
+1864,45,Delhi,2025-03-30,Completed,Invested,Success,40332
+1865,28,Bangalore,2025-05-22,Rejected,Invested,Success,46336
+1866,21,Pune,2025-07-22,Pending,Invested,Success,8917
+1867,32,Delhi,2025-11-05,Completed,Invested,Success,13862
+1868,23,Bangalore,2025-08-15,Completed,Not Invested,Success,1709
+1869,47,Delhi,2025-11-30,Completed,Not Invested,Success,38421
+1870,55,Delhi,2025-08-10,Completed,Invested,Pending,5398
+1871,19,Pune,2025-02-10,Completed,Invested,Success,19062
+1872,32,Patna,2025-07-15,Pending,Not Invested,Success,11371
+1873,28,Patna,2025-03-09,Completed,Invested,Pending,8110
+1874,25,Delhi,2025-09-21,Pending,Invested,Success,44345
+1875,43,Mumbai,2025-01-02,Pending,Invested,Success,27882
+1876,22,Bangalore,2025-05-05,Pending,Invested,Success,16291
+1877,23,Mumbai,2025-04-20,Completed,Invested,Failed,35812
+1878,43,Mumbai,2025-03-27,Completed,Invested,Success,38790
+1879,21,Delhi,2025-04-30,Completed,Invested,Failed,2870
+1880,36,Delhi,2025-05-07,Completed,Invested,Success,20165
+1881,37,Delhi,2025-09-12,Completed,Invested,Success,5210
+1882,50,Delhi,2025-07-02,Completed,Invested,Success,828
+1883,37,Patna,2025-01-16,Completed,Not Invested,Success,46951
+1884,29,Delhi,2025-03-03,Completed,Not Invested,Success,38847
+1885,18,Patna,2025-06-07,Completed,Invested,Success,21112
+1886,43,Patna,2025-09-25,Completed,Invested,Success,46390
+1887,31,Delhi,2025-02-04,Pending,Not Invested,Success,7294
+1888,55,Pune,2025-09-24,Pending,Invested,Success,33388
+1889,54,Bangalore,2025-03-05,Completed,Invested,Success,7249
+1890,28,Mumbai,2025-02-19,Completed,Not Invested,Success,47031
+1891,53,Patna,2025-09-12,Completed,Not Invested,Success,21108
+1892,30,Bangalore,2025-05-29,Completed,Not Invested,Success,15950
+1893,20,Pune,2025-11-21,Completed,Invested,Success,4175
+1894,50,Mumbai,2025-10-31,Pending,Not Invested,Success,18960
+1895,23,Mumbai,2025-10-03,Completed,Invested,Success,38911
+1896,27,Patna,2025-06-21,Completed,Not Invested,Failed,12060
+1897,22,Delhi,2025-07-20,Completed,Invested,Success,32963
+1898,40,Pune,2025-11-20,Completed,Invested,Success,32163
+1899,27,Patna,2025-02-04,Completed,Not Invested,Success,48651
+1900,19,Pune,2025-08-04,Completed,Invested,Success,3670
+1901,30,Delhi,2025-03-06,Completed,Invested,Success,33623
+1902,57,Delhi,2025-01-08,Completed,Not Invested,Success,29310
+1903,19,Patna,2025-10-28,Completed,Invested,Success,10218
+1904,37,Delhi,2025-11-28,Completed,Invested,Success,528
+1905,18,Bangalore,2025-03-17,Completed,Invested,Success,48099
+1906,54,Mumbai,2025-06-23,Rejected,Not Invested,Success,17897
+1907,26,Patna,2025-02-16,Completed,Not Invested,Success,44162
+1908,34,Pune,2025-01-15,Completed,Invested,Success,42287
+1909,26,Bangalore,2025-05-27,Completed,Not Invested,Pending,45906
+1910,28,Patna,2025-01-26,Completed,Invested,Success,48157
+1911,32,Delhi,2025-11-04,Completed,Not Invested,Success,2524
+1912,41,Delhi,2025-04-03,Completed,Invested,Failed,39107
+1913,55,Delhi,2025-08-20,Pending,Invested,Success,14003
+1914,52,Delhi,2025-01-21,Completed,Not Invested,Success,10803
+1915,47,Pune,2025-11-03,Completed,Invested,Success,17638
+1916,48,Bangalore,2025-02-07,Completed,Invested,Failed,25845
+1917,22,Mumbai,2025-10-03,Pending,Invested,Success,30005
+1918,31,Pune,2025-06-06,Completed,Not Invested,Success,2406
+1919,28,Pune,2025-06-28,Completed,Invested,Success,40667
+1920,26,Mumbai,2025-05-12,Completed,Invested,Pending,8461
+1921,51,Mumbai,2025-11-07,Completed,Invested,Success,26640
+1922,29,Delhi,2025-01-28,Completed,Invested,Success,12531
+1923,52,Pune,2025-09-17,Completed,Invested,Failed,15628
+1924,52,Patna,2025-03-17,Completed,Not Invested,Success,16163
+1925,18,Mumbai,2025-03-08,Completed,Not Invested,Success,34728
+1926,57,Mumbai,2025-07-13,Completed,Invested,Success,16182
+1927,39,Bangalore,2025-06-11,Completed,Invested,Success,15693
+1928,46,Patna,2025-09-14,Pending,Invested,Failed,29061
+1929,25,Patna,2025-03-13,Completed,Invested,Success,44313
+1930,28,Mumbai,2025-03-28,Completed,Not Invested,Success,8266
+1931,58,Delhi,2025-09-19,Completed,Invested,Success,30344
+1932,54,Bangalore,2025-08-02,Completed,Invested,Success,29932
+1933,31,Patna,2025-06-02,Pending,Not Invested,Pending,30004
+1934,47,Mumbai,2025-07-29,Completed,Invested,Success,37646
+1935,52,Patna,2025-03-02,Completed,Not Invested,Success,40797
+1936,38,Bangalore,2025-09-25,Completed,Invested,Success,21358
+1937,54,Bangalore,2025-09-19,Completed,Not Invested,Failed,3571
+1938,22,Pune,2025-08-06,Completed,Not Invested,Success,17439
+1939,36,Mumbai,2025-10-10,Completed,Not Invested,Success,25431
+1940,31,Bangalore,2025-05-16,Completed,Not Invested,Success,44960
+1941,43,Pune,2025-04-03,Pending,Invested,Success,1540
+1942,21,Pune,2025-04-19,Completed,Invested,Success,3186
+1943,42,Patna,2025-08-29,Pending,Not Invested,Success,13166
+1944,59,Patna,2025-05-22,Pending,Invested,Success,35821
+1945,42,Pune,2025-10-18,Pending,Invested,Success,2279
+1946,35,Patna,2025-08-25,Completed,Invested,Success,13686
+1947,57,Bangalore,2025-11-08,Completed,Invested,Failed,16959
+1948,25,Delhi,2025-06-26,Pending,Invested,Success,21210
+1949,56,Bangalore,2025-05-21,Completed,Invested,Pending,22719
+1950,57,Pune,2025-07-08,Completed,Not Invested,Success,5557
+1951,31,Pune,2025-02-18,Pending,Invested,Success,19233
+1952,49,Bangalore,2025-10-29,Pending,Invested,Failed,19657
+1953,55,Patna,2025-07-09,Completed,Invested,Success,35530
+1954,50,Patna,2025-05-16,Completed,Invested,Success,20113
+1955,40,Pune,2025-02-12,Completed,Not Invested,Pending,43576
+1956,32,Mumbai,2025-03-31,Pending,Invested,Success,17992
+1957,50,Patna,2025-10-22,Rejected,Invested,Success,21246
+1958,42,Bangalore,2025-09-02,Completed,Not Invested,Success,5688
+1959,34,Patna,2025-07-11,Completed,Invested,Success,42070
+1960,50,Bangalore,2025-11-14,Pending,Invested,Success,30180
+1961,19,Pune,2025-04-16,Completed,Invested,Success,38325
+1962,31,Patna,2025-11-06,Completed,Not Invested,Success,37266
+1963,57,Bangalore,2025-08-21,Rejected,Invested,Success,9364
+1964,57,Pune,2025-09-22,Completed,Invested,Success,36945
+1965,56,Mumbai,2025-02-06,Completed,Invested,Success,6296
+1966,23,Bangalore,2025-11-01,Completed,Invested,Success,47718
+1967,23,Mumbai,2025-02-10,Completed,Invested,Success,39631
+1968,20,Mumbai,2025-01-17,Pending,Invested,Success,8623
+1969,24,Delhi,2025-10-04,Completed,Invested,Success,8722
+1970,25,Patna,2025-11-03,Rejected,Not Invested,Success,24574
+1971,59,Bangalore,2025-02-28,Completed,Not Invested,Success,46922
+1972,32,Mumbai,2025-07-02,Completed,Invested,Failed,30325
+1973,46,Delhi,2025-02-10,Completed,Not Invested,Success,37339
+1974,50,Pune,2025-02-08,Completed,Invested,Success,42076
+1975,47,Bangalore,2025-07-11,Completed,Invested,Success,3286
+1976,56,Mumbai,2025-09-24,Completed,Not Invested,Success,34138
+1977,44,Patna,2025-05-27,Completed,Not Invested,Failed,37464
+1978,53,Delhi,2025-11-29,Completed,Not Invested,Failed,45064
+1979,46,Mumbai,2025-05-07,Pending,Invested,Success,26488
+1980,55,Patna,2025-02-15,Completed,Not Invested,Success,36007
+1981,50,Mumbai,2025-02-14,Pending,Invested,Failed,34208
+1982,54,Bangalore,2025-01-01,Completed,Not Invested,Pending,33608
+1983,44,Bangalore,2025-06-17,Completed,Not Invested,Success,30215
+1984,50,Bangalore,2025-04-18,Completed,Invested,Success,24306
+1985,21,Delhi,2025-01-19,Completed,Not Invested,Success,37401
+1986,39,Bangalore,2025-11-28,Completed,Invested,Pending,17543
+1987,19,Patna,2025-03-13,Pending,Invested,Success,10725
+1988,27,Mumbai,2025-04-19,Pending,Invested,Success,10252
+1989,22,Pune,2025-09-25,Completed,Invested,Success,3957
+1990,27,Patna,2025-08-28,Completed,Not Invested,Success,43116
+1991,50,Patna,2025-10-28,Pending,Not Invested,Success,9741
+1992,55,Bangalore,2025-03-31,Completed,Invested,Pending,953
+1993,30,Delhi,2025-04-13,Pending,Not Invested,Success,10396
+1994,48,Mumbai,2025-09-07,Pending,Not Invested,Success,22326
+1995,53,Delhi,2025-01-08,Pending,Invested,Success,11476
+1996,41,Mumbai,2025-06-02,Completed,Not Invested,Success,49140
+1997,32,Mumbai,2025-06-23,Completed,Invested,Success,34086
+1998,46,Delhi,2025-06-07,Completed,Not Invested,Success,5368
+1999,25,Patna,2025-08-03,Completed,Invested,Success,16896
+2000,22,Mumbai,2025-06-26,Pending,Invested,Success,32134

@@ -1,0 +1,116 @@
+# VESTRIX
+
+## FinTech Business & Product Intelligence Platform
+
+### Project Objective
+
+To analyse customer journeys, payment
+performance, investment behaviour and
+business performance using data analytics.
+
+### Core Modules
+
+1. Customer Acquisition Analysis
+2. Payment & Transaction Intelligence
+3. Customer Retention Analysis
+4. Investment Behaviour Analysis
+5. Product Experimentation
+6. Executive Business Intelligence
+
+### Technology Stack
+
+- Python
+- SQL
+- Excel
+- Power BI
+- Git and GitHub
+
+### Project Domain
+
+FinTech / Business Analytics
+
+
+# VESTRIX – Business Intelligence Dashboard
+
+## Project Overview
+VESTRIX is a Business Intelligence project focused on customer analytics, investment participation, KYC verification and payment performance.
+
+## Tools & Technologies
+- Power BI
+- DAX
+- Data Visualization
+- Business Intelligence
+
+## Dashboard Features
+- Customer Analysis
+- Payment Performance Analysis
+- Payment Method Analysis
+- KYC Verification Analysis
+- Customer Investment Analysis
+- City-wise Customer Distribution
+- Payment Failure Analysis
+
+## Key Business Metrics
+- Total Customers
+- Total Payments
+- Successful Payments
+- Failed Payments
+- Pending Payments
+- Payment Success Rate
+- Total Investment Amount
+- Total Payment Amount
+
+## Business Insights
+The project provides insights into customer behavior, payment reliability, investment participation and operational performance.
+
+## Project Objective
+To transform business data into meaningful insights that support data-driven decision-making.
+
+## Power BI Dashboard
+
+The project includes two report pages:
+
+1. Executive Dashboard
+2. Business Insights
+
+## Key Features
+- Interactive KPI Cards
+- Payment Performance Analysis
+- Customer Investment Analysis
+- KYC Verification Analysis
+- City-wise Customer Analysis
+- Business Recommendations
+
+## Project Deliverables
+- Power BI Dashboard (.pbix)
+- PDF Business Intelligence Report
+- Python Analysis Scripts
+- SQL Analysis Files
+- Project Documentation
+
+## Project Goal
+To support data-driven decision-making through customer and payment analytics.
+
+## Business Analyst Project Impact
+
+### Business Problems Addressed
+- Identified payment success and failure patterns.
+- Analysed customer investment participation.
+- Evaluated KYC verification funnel.
+- Compared customer distribution across cities.
+- Analysed payment methods and transaction performance.
+
+### Technical Implementation
+- SQL for data extraction and business analysis.
+- Python for customer and payment analytics.
+- Power BI and DAX for interactive dashboards.
+- Excel for business reporting.
+
+### Business Value
+- Helps identify payment improvement opportunities.
+- Supports customer segmentation and engagement.
+- Highlights KYC completion gaps.
+- Enables data-driven business decisions.
+
+### Project Outcome
+VESTRIX demonstrates an end-to-end Business Intelligence workflow, from structured data analysis to interactive reporting and actionable business recommendations.
