@@ -141,3 +141,40 @@ VESTRIX demonstrates an end-to-end Business Intelligence workflow, from structur
 - Customer Analytics
 - Payment Performance Analysis
 - Business Insights and Recommendations
+
+## 🏗️ Project Architecture
+
+VESTRIX follows an end-to-end Business Intelligence workflow.
+
+```text
+Raw Customer & Payment Data
+           |
+           v
+     SQL Database
+           |
+           v
+ Python Data Analysis
+           |
+           v
+ Excel Business Reports
+           |
+           v
+ Power BI Data Modeling
+           |
+           v
+ DAX Measures & KPIs
+           |
+           v
+ Interactive BI Dashboard
+           |
+           v
+ Business Insights & Recommendations
+```
+
+### Workflow
+1. Structured customer and payment data is stored in a SQL database.
+2. Python scripts perform business-focused data analysis.
+3. Excel reports organize analytical outputs.
+4. Power BI transforms data into interactive dashboards.
+5. DAX measures calculate business KPIs.
+6. Business insights support data-driven decisions.
