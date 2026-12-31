@@ -1,3 +1,10 @@
+# VESTRIX – Business Intelligence Project
+## 📊 VESTRIX Dashboard Preview
+
+The VESTRIX Executive Dashboard provides a consolidated view of customer analytics, investment participation, KYC performance, and payment operations.
+
+![VESTRIX Executive Dashboard](assets/VESTRIX_Executive_Dashboard.png)
+
 # VESTRIX
 
 ## FinTech Business & Product Intelligence Platform
