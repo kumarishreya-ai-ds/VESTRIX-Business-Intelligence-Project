@@ -121,3 +121,23 @@ To support data-driven decision-making through customer and payment analytics.
 
 ### Project Outcome
 VESTRIX demonstrates an end-to-end Business Intelligence workflow, from structured data analysis to interactive reporting and actionable business recommendations.
+
+## 🛠️ Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| Python | Customer and Payment Data Analysis |
+| SQL | Database Management and Business Analysis |
+| Power BI | Interactive Dashboard Development |
+| DAX | Business Metrics and KPI Calculations |
+| Excel | Business Reporting |
+| Git & GitHub | Version Control and Project Hosting |
+
+### Core Skills Demonstrated
+- Data Cleaning and Analysis
+- Business Intelligence
+- Data Visualization
+- KPI Development
+- Customer Analytics
+- Payment Performance Analysis
+- Business Insights and Recommendations
