@@ -178,3 +178,27 @@ Raw Customer & Payment Data
 4. Power BI transforms data into interactive dashboards.
 5. DAX measures calculate business KPIs.
 6. Business insights support data-driven decisions.
+
+## 📈 Key Business Findings
+
+The analysis of VESTRIX customer and payment data revealed the following findings:
+
+| Business Metric | Result |
+|---|---:|
+| Total Customers | 1,000 |
+| Total Payments | 1,000 |
+| Successful Payments | 849 |
+| Failed Payments | 101 |
+| Pending Payments | 50 |
+| Payment Success Rate | 84.90% |
+| KYC Completed | 702 |
+| KYC Pending | 204 |
+| KYC Rejected | 94 |
+| Invested Customers | 609 |
+| Investment Participation Rate | 60.90% |
+
+### Business Observations
+- Payment success rate indicates opportunities to improve transaction reliability.
+- KYC analysis highlights a gap in verification completion.
+- Investment participation analysis helps identify customer engagement opportunities.
+- Payment failure analysis helps identify operational improvement areas.
